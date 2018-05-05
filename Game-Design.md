@@ -24,7 +24,7 @@ Undecided
 
 **Tech Stack:**
 
-See [Tech Stack Page](Tech-Stack)
+See [Tech Stack](Tech-Stack)
 
 **Abstract:**
 
@@ -52,11 +52,11 @@ Possibly player base attacks can cause buildings to require repair before resumi
 
 **_Battle System_**
 
-See [battle systems page](Battle-Systems)
+See [battle systems](Battle-Systems)
 
 **_Resource Mining_**
 
-See [resource mining page](Resource-Mining)
+See [resource mining](Resource-Mining)
 
 **Decentraland Battlegrounds:**
 
@@ -64,4 +64,4 @@ Visually this can look similar to World of Warcraft battleground maps.
 
 **Blockchain and Economy systems**
 
-See [economy systems pages](Economy-Systems)
+See [economy systems](Economy-Systems)
