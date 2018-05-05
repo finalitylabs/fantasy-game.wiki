@@ -38,6 +38,9 @@
 
 PLACEHOLDER is an expansive world where gamers will build a decentralized economy, discover rare units/items, and battle for control of strongholds and resources…. 
 
+**Story:**
+See [Story page](Story)
+
 **Game Mechanics:**
 
 **_Grid System_**
