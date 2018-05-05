@@ -32,6 +32,10 @@ PLACEHOLDER is an expansive world where gamers will build a decentralized econom
 
 See [Story page](Story) that covers story and who the player is
 
+**Art Style**
+
+See [Art Style page](Art-Style)
+
 **Game Mechanics:**
 
 **_Grid System_**
