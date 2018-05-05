@@ -86,6 +86,10 @@ Current area of research. But early ideas here revolve around a decentralized ge
 
 Visually this can look similar to World of Warcraft battleground maps.
 
+** Blockchain/Economy systems **
+
+See [economy systems pages](Economy-Systems)
+
 **_Decentraland Calculations:_**
 
 Here we describe the contested battle arena as represented in 3D by the Decentraland client. This will need parcels of land to be owned and how much is calculated here. We should keep the number of contested keeps/strongholds to a finite N. N=1 is the simplest case and would require the least amount of land contested.
