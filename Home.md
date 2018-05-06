@@ -1,3 +1,3 @@
-Welcome to the fantasy-game (name WIP) wiki!
+Welcome to the (name WIP) wiki!
 
 See the [game design](Game-Design) section.
