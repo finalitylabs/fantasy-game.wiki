@@ -1,3 +1,5 @@
+[*PAGE MOVED*](https://github.com/finalitylabs/fantasy-game-wiki)
+
 **Name:** 
 
 Undecided
