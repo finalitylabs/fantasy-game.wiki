@@ -1,3 +1,5 @@
+[*PAGE MOVED*](https://github.com/finalitylabs/fantasy-game-wiki)
+
 **_Decentraland Calculations:_**
 
 Here we describe the contested battle arena as represented in 3D by the Decentraland client. This will need parcels of land to be owned and how much is calculated here. We should keep the number of contested keeps/strongholds to a finite N. N=1 is the simplest case and would require the least amount of land contested.
