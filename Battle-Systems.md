@@ -1,3 +1,5 @@
+[*PAGE MOVED*](https://github.com/finalitylabs/fantasy-game-wiki)
+
 **Mass unit resource battles (non-interactive):**
 
 Buying and finding military units increases two global stats of the players, attack points AP and defense points DP.  Ethergoo handles units with arrays like *unitInfo[5] = Unit(5, 500, 250, 0, 20, 0, 0, 0, true); *while we are going to explore the option of tradable units. We will likely have base units as arrays of packed bytes and rare units as 721 objects. Mining units must provide the vok resources needed to fuel battle campaigns. Vok will need to be burned to amass and move armies into attacking positions against enemy strongholds.
