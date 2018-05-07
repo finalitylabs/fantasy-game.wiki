@@ -1,3 +1,5 @@
+[*PAGE MOVED HERE*](https://github.com/finalitylabs/fantasy-game-wiki)
+
 ## Idea 
 You start on an island habituated by a basic village. A meteorite has crashed at the norther-most region of your island. Upon years of examining the rock, you've been able to use its magical energy to build a brand new civilization like the world as never known.
 
