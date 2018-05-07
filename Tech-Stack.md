@@ -1,3 +1,5 @@
+[*PAGE MOVED HERE*](https://github.com/finalitylabs/fantasy-game-wiki)
+
 * JS/TS
 
 * Solidity
